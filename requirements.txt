@@ -1,0 +1,6 @@
+streamlit
+plotly
+numpy
+matplotlib
+pandas
+reportlab
